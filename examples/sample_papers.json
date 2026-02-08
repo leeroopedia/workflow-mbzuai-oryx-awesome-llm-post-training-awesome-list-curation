@@ -1,0 +1,90 @@
+{
+    "paper_survey_001": {
+        "Title": "A Survey on Post-training of Large Language Models",
+        "Authors": "Author A, Author B",
+        "Abstract": "This survey provides a comprehensive overview of post-training techniques for large language models, covering fine-tuning, RLHF, and alignment methods.",
+        "TL;DR": "Comprehensive survey of LLM post-training methods including fine-tuning and RLHF.",
+        "Publication Year": 2025,
+        "Venue (Conference/Journal)": "arXiv.org",
+        "Link": "https://arxiv.org/abs/2503.06072",
+        "References": [],
+        "Citations": []
+    },
+    "paper_rl_001": {
+        "Title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+        "Authors": "DeepSeek Team",
+        "Abstract": "We present DeepSeek-R1, a model that demonstrates strong reasoning capabilities achieved through large-scale reinforcement learning. The model shows emergent abilities in mathematical and logical reasoning tasks.",
+        "TL;DR": "DeepSeek-R1 uses reinforcement learning to enhance LLM reasoning capabilities.",
+        "Publication Year": 2025,
+        "Venue (Conference/Journal)": "arXiv.org",
+        "Link": "https://arxiv.org/abs/2501.12948",
+        "References": [],
+        "Citations": []
+    },
+    "paper_reward_001": {
+        "Title": "PRMBench: A Fine-grained and Challenging Benchmark for Process-Level Reward Models",
+        "Authors": "Author C, Author D",
+        "Abstract": "We introduce PRMBench, a benchmark for evaluating process reward models that assess the correctness of individual reasoning steps in mathematical problem solving.",
+        "TL;DR": "A benchmark for evaluating process reward models on step-level reasoning.",
+        "Publication Year": 2025,
+        "Venue (Conference/Journal)": "arXiv.org",
+        "Link": "https://arxiv.org/abs/2501.03124",
+        "References": [],
+        "Citations": []
+    },
+    "paper_mcts_001": {
+        "Title": "rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking",
+        "Authors": "Author E, Author F",
+        "Abstract": "We propose rStar-Math, a method that enables small language models to achieve strong mathematical reasoning through Monte Carlo Tree Search guided self-evolution.",
+        "TL;DR": "Small LLMs achieve strong math reasoning via MCTS-guided self-evolution.",
+        "Publication Year": 2025,
+        "Venue (Conference/Journal)": "arXiv.org",
+        "Link": "https://arxiv.org/abs/2501.04519",
+        "References": [],
+        "Citations": []
+    },
+    "paper_safety_001": {
+        "Title": "SafeChain: Safety of Language Models with Long Chain-of-Thought Reasoning Capabilities",
+        "Authors": "Author G, Author H",
+        "Abstract": "We study the safety implications of long chain-of-thought reasoning in language models and propose SafeChain, a framework for maintaining alignment during extended reasoning.",
+        "TL;DR": "Framework for maintaining safety alignment during long chain-of-thought reasoning.",
+        "Publication Year": 2025,
+        "Venue (Conference/Journal)": "arXiv.org",
+        "Link": "https://arxiv.org/abs/2502.12025",
+        "References": [],
+        "Citations": []
+    },
+    "paper_benchmark_001": {
+        "Title": "MR-Ben: A Meta-Reasoning Benchmark for Evaluating System-2 Thinking in LLMs",
+        "Authors": "Author I, Author J",
+        "Abstract": "MR-Ben is a benchmark designed to evaluate the meta-reasoning and system-2 thinking capabilities of large language models across diverse reasoning tasks.",
+        "TL;DR": "Benchmark for evaluating meta-reasoning in LLMs.",
+        "Publication Year": 2024,
+        "Venue (Conference/Journal)": "NeurIPS",
+        "Link": "https://openreview.net/forum?id=GN2qbxZlni",
+        "References": [],
+        "Citations": []
+    },
+    "paper_explain_001": {
+        "Title": "Distilling System 2 into System 1",
+        "Authors": "Author K, Author L",
+        "Abstract": "We explore how to distill the slow, deliberate reasoning of System 2 thinking into fast System 1 responses in language models.",
+        "TL;DR": "Distilling slow thinking capabilities into fast LLM inference.",
+        "Publication Year": 2024,
+        "Venue (Conference/Journal)": "arXiv.org",
+        "Link": "https://arxiv.org/abs/2407.06023",
+        "References": [],
+        "Citations": []
+    },
+    "paper_policy_001": {
+        "Title": "Step-DPO: Step-wise Preference Optimization for Long-chain Reasoning of LLMs",
+        "Authors": "Author M, Author N",
+        "Abstract": "We propose Step-DPO, a method that applies direct preference optimization at each reasoning step for improving long-chain reasoning in language models.",
+        "TL;DR": "Step-wise DPO for improving long-chain reasoning in LLMs.",
+        "Publication Year": 2024,
+        "Venue (Conference/Journal)": "arXiv.org",
+        "Link": "https://arxiv.org/abs/2406.18629",
+        "References": [],
+        "Citations": []
+    }
+}

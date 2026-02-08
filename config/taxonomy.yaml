@@ -1,0 +1,138 @@
+# Category Taxonomy for Awesome LLM Post-Training
+# =================================================
+# Derived from the companion survey paper (arXiv:2502.21321).
+# Each category has a name, emoji icon, description, and keyword patterns
+# used for automatic categorization.
+
+categories:
+  - name: "Survey"
+    icon: "🔍"
+    description: "Survey and overview papers on LLM post-training"
+    format: "table"  # Use table format for survey section
+    keywords:
+      - "survey"
+      - "overview"
+      - "review"
+      - "taxonomy"
+      - "comprehensive study"
+
+  - name: "LLMs-in-RL"
+    icon: "🤖"
+    description: "LLM-augmented reinforcement learning approaches"
+    format: "bullet"
+    keywords:
+      - "reinforcement learning"
+      - "RLHF"
+      - "RL scaling"
+      - "RL fine-tuning"
+      - "deepseek"
+      - "reasoning capability"
+      - "instruction following"
+
+  - name: "Reward Learning"
+    icon: "🏆"
+    description: "Process and outcome reward models for LLM training"
+    format: "bullet"
+    keywords:
+      - "reward model"
+      - "process reward"
+      - "outcome reward"
+      - "reward learning"
+      - "self-rewarding"
+      - "human feedback"
+      - "preference"
+      - "verifier"
+
+  - name: "Policy Optimization"
+    icon: "🚀"
+    description: "Policy optimization methods for LLM alignment"
+    format: "bullet"
+    keywords:
+      - "policy optimization"
+      - "PPO"
+      - "DPO"
+      - "GRPO"
+      - "offline RL"
+      - "imitation learning"
+      - "preference optimization"
+
+  - name: "MCTS/Tree Search"
+    icon: "🌲"
+    description: "Monte Carlo Tree Search and tree-based reasoning methods"
+    format: "bullet"
+    keywords:
+      - "MCTS"
+      - "monte carlo tree"
+      - "tree search"
+      - "tree of thought"
+      - "tree-based"
+      - "decoding"
+
+  - name: "Explainability"
+    icon: "💡"
+    description: "Interpretability and explainability of LLM reasoning"
+    format: "bullet"
+    keywords:
+      - "explainability"
+      - "interpretability"
+      - "system 1"
+      - "system 2"
+      - "slow thinking"
+      - "fast thinking"
+      - "chain-of-thought"
+
+  - name: "Benchmark and Datasets"
+    icon: "📊"
+    description: "Benchmarks and datasets for evaluating LLM reasoning"
+    format: "bullet"
+    keywords:
+      - "benchmark"
+      - "dataset"
+      - "evaluation"
+      - "exam"
+      - "test"
+
+  - name: "Reasoning and Safety"
+    icon: "🛡️"
+    description: "Safety alignment and reasoning robustness"
+    format: "bullet"
+    keywords:
+      - "safety"
+      - "alignment"
+      - "jailbreak"
+      - "adversarial"
+      - "robustness"
+      - "guardrail"
+      - "backdoor"
+
+  - name: "RL & LLM Fine-Tuning Repositories"
+    icon: "🛠️"
+    description: "Open-source repositories and frameworks for RL-based LLM fine-tuning"
+    format: "table"
+    keywords:
+      - "repository"
+      - "framework"
+      - "library"
+      - "implementation"
+      - "open-source"
+
+  - name: "Applications & Benchmarks"
+    icon: "⚡"
+    description: "Real-world applications and evaluation benchmarks"
+    format: "bullet"
+    keywords:
+      - "application"
+      - "autonomous"
+      - "agent"
+      - "simulation"
+
+  - name: "Tutorials & Courses"
+    icon: "📚"
+    description: "Educational materials, tutorials, and courses"
+    format: "bullet"
+    keywords:
+      - "tutorial"
+      - "course"
+      - "lecture"
+      - "workshop"
+      - "bootcamp"

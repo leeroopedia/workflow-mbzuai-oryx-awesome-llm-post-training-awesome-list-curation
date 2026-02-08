@@ -1,0 +1,54 @@
+# Awesome List Curation - Default Configuration
+# ================================================
+
+# Path to the input paper corpus (JSON file from Deep Paper Collection workflow)
+corpus_path: "examples/sample_papers.json"
+
+# Path to the taxonomy definition file
+taxonomy_path: "config/taxonomy.yaml"
+
+# Output directory for generated files
+output_dir: "output"
+
+# Output README filename
+output_filename: "README.md"
+
+# Badge configuration
+badges:
+  # Color for arXiv papers
+  arxiv_color: "red"
+  # Color for peer-reviewed venue papers
+  venue_color: "blue"
+  # Badge service URL
+  service_url: "https://img.shields.io/badge"
+
+# Paper entry formatting
+formatting:
+  # Sort order within categories: "date_desc" (newest first) or "date_asc" (oldest first)
+  sort_order: "date_desc"
+  # Minimum year to include (papers older than this are excluded)
+  min_year: 2020
+  # Maximum number of papers per category (0 = unlimited)
+  max_per_category: 0
+
+# README template settings
+readme:
+  # Title of the awesome list
+  title: "Awesome LLM Post-Training"
+  # One-line description
+  description: "A curated collection of papers, tools, and resources for LLM post-training research."
+  # GitHub repository URL (for star history badge)
+  repo_url: ""
+  # ArXiv paper ID for companion survey
+  arxiv_id: "2502.21321"
+  # License type
+  license: "CC-BY-NC-SA-4.0"
+
+# Categorization settings
+categorization:
+  # Strategy: "keyword" (title/abstract keyword matching) or "manual" (from assignments file)
+  strategy: "keyword"
+  # Path to manual assignments file (used when strategy is "manual")
+  assignments_path: ""
+  # When a paper matches multiple categories, use the first match
+  first_match_only: true
